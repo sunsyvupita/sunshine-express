@@ -1,0 +1,65 @@
+@font-face{font-family:Lilita;src:url(LilitaOne.ttf);font-display:swap}
+:root{color-scheme:light;--sky:#1697ee;--pale:#dcf1ff;--sun:#ffd21f;--ink:#0d1b33;--orange:#f2641b;--white:#fff;--side:max(5vw,16px,calc((100vw - 1160px)/2))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 "Nunito Sans","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.btn,.tile b,.big,.noart{font-family:Lilita,"Arial Black",Impact,sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);margin:0 0 16px}
+h2{font-size:clamp(28px,3.4vw,38px);margin:0 0 20px}
+h3{font-size:22px;margin:0 0 10px}
+p{margin:0 0 16px;max-width:66ch}
+a{color:#0a55a8;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:4px solid var(--orange);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+small{display:block;font-size:14px;line-height:1.4;font-weight:400}
+.small{font-size:14px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:12px;z-index:9}
+header{position:sticky;top:0;z-index:5;background:var(--sun);border-bottom:4px solid var(--ink);display:flex;align-items:center;gap:8px 28px;padding:8px var(--side)}
+.logo{font-size:24px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.scroll{overflow-x:auto}
+nav{display:flex;gap:4px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+.framed{align-self:center}.framed img{border:4px solid var(--ink);border-radius:18px}
+nav a{flex:none;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none;padding:9px 12px;border-radius:10px}
+nav a:hover{background:#ffe679}nav a[aria-current]{background:var(--ink);color:#fff}
+.band{padding:clamp(36px,5vw,68px) var(--side)}
+.in{max-width:1160px;margin:auto}
+.sky{background:var(--pale)}.sun{background:var(--sun)}
+.hero{background:var(--sky);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;border-bottom:4px solid var(--ink)}
+.hero .say{padding:clamp(32px,5vw,72px) clamp(20px,3.5vw,56px) clamp(32px,5vw,72px) var(--side);align-self:center;background:var(--sky)}
+.hero h1{color:#fff;text-shadow:0 3px 0 var(--ink),2px 0 0 var(--ink),-2px 0 0 var(--ink),0 -2px 0 var(--ink),2px 2px 0 var(--ink),-2px 2px 0 var(--ink)}
+.hero p{font-size:19px;font-weight:600;color:#04152f}
+.hero .art{border-left:4px solid var(--ink)}
+.hero .art img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.hero.plain{grid-template-columns:1fr}.hero.plain .say{padding-block:clamp(36px,5vw,64px)}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);font-size:23px;text-decoration:none;padding:14px 26px 15px;border:4px solid var(--ink);border-radius:16px;box-shadow:0 6px 0 var(--ink)}
+.btn:hover{background:#ffe05c}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ink)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:22px}
+.tile{display:flex;flex-direction:column;background:#fff;color:var(--ink);text-decoration:none;border:4px solid var(--ink);border-radius:18px;overflow:hidden}
+.tile img,.noart{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:4px solid var(--ink)}
+.tile b{font-size:20px;padding:14px 16px 17px}nav a:hover[aria-current]{color:var(--ink)}.tile:hover b{color:#0a55a8;text-decoration:underline}
+.noart{display:grid;place-items:center;background:var(--orange);color:#fff;font-size:34px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+ul,ol{margin:0 0 16px;padding-left:1.3em;max-width:66ch}li{margin:0 0 10px;padding-left:4px}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:6px 0 6px 58px;min-height:46px;margin-bottom:14px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:12px;background:var(--ink);color:#fff;font:400 23px/42px Lilita,"Arial Black",sans-serif;text-align:center}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-size:15px;padding:8px 14px 8px 0;border-bottom:4px solid var(--ink)}
+td{padding:12px 14px 12px 0;border-bottom:1px solid #0d1b3333;vertical-align:top}
+.stack td:first-child{font-weight:800}
+.drones td:nth-child(n+2){font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.bars{list-style:none;padding:0;margin:0 0 4px;max-width:none}
+.bars li{display:grid;grid-template-columns:62px 1fr 60px;align-items:center;gap:10px;margin:0 0 8px;padding:0}
+.bars i{display:block;height:24px;background:var(--orange);border:3px solid var(--ink);border-radius:7px}
+.bars b{font-variant-numeric:tabular-nums}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
+.maps>div{border-top:4px solid var(--ink);padding-top:14px}.big{display:block;font-size:46px;color:var(--orange);margin-bottom:6px}
+details{border-bottom:2px solid var(--ink);max-width:760px}summary{cursor:pointer;font-weight:800;font-size:19px;padding:15px 0}details p{padding-bottom:4px}
+footer{background:var(--ink);color:#fff}footer a:not(.btn){color:var(--sun)}
+.links{display:flex;flex-wrap:wrap;gap:6px 24px;margin:26px 0 14px}.links a{padding:8px 0;font-weight:700}
+@media(max-width:820px){header{flex-direction:column;align-items:stretch;padding-inline:0}.logo{padding-left:16px}nav{padding:0 10px}
+.hero{grid-template-columns:1fr}.hero .art{grid-row:1;border:0;border-bottom:4px solid var(--ink)}.hero .art img{min-height:0;aspect-ratio:16/9}.hero .say{padding:26px 16px 34px}
+.two{grid-template-columns:1fr}}
+@media(max-width:600px){body{font-size:16px}table{font-size:15px}td{padding-right:10px}.drones th,.drones td{padding-right:8px;font-size:14px}.drones small{display:none}
+.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid #0d1b3333}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-size:18px}
+.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:700}}
