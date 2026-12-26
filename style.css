@@ -15,7 +15,7 @@ small{display:block;font-size:14px;line-height:1.4;font-weight:400}
 .small{font-size:14px}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:12px;z-index:9}
 header{position:sticky;top:0;z-index:5;background:var(--sun);border-bottom:4px solid var(--ink);display:flex;align-items:center;gap:8px 28px;padding:8px var(--side)}
-.logo{font-size:24px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo{flex:none;font-size:24px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .scroll{overflow-x:auto}
 nav{display:flex;gap:4px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
 .framed{align-self:center}.framed img{border:4px solid var(--ink);border-radius:18px}
